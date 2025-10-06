@@ -1,0 +1,483 @@
+:root{
+  color: rgb(255, 255 ,255);
+  color: rgb(0, 0, 0)
+}
+
+.blogtitle{
+  display: flex;
+  gap: 0.5rem;
+}
+
+.blogtitle span{
+font-size: 50px;
+}
+
+.blogtitle h1{
+font-size: 100px; 
+font-weight: bolder;
+}
+
+.blogtitle p{
+margin-top: 21px;
+color: rgb(255, 255 ,255, 0.7);
+font-size: 20px;
+}
+
+/* imgleft */
+
+.imgleft{
+  display: flex;
+}
+
+.imgleft div div img{
+width: 90%;
+}
+
+.imgleft div h6{
+  font-size: 10px;
+ font-weight: bolder;
+}
+
+.imgleft div h3{
+ font-size: 50px;
+ font-weight: bolder;
+ margin-top: 0.5rem;
+}
+
+.imgleft div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 15px;
+}
+
+.btnReadallLeft{
+  justify-content: end;
+  display: flex;
+  gap: 0.3rem;
+  margin-top: 1rem;
+}
+
+.btnReadallLeft button{
+ height: 30px;
+ width: 110px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 13px;
+}
+
+.btnReadallLeft div{
+ width: 30px;
+ height: 30px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+}
+
+.btnReadallLeft div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btnReadallLeft div img{ 
+ width: 50% !important
+}
+
+@media screen and (max-width:992.5px){
+.blogtitle span{
+font-size: 35px;
+}
+
+.blogtitle h1{
+font-size: 80px; 
+font-weight: bolder;
+}
+
+.blogtitle p{
+margin-top: 17px;
+color: rgb(255, 255 ,255, 0.7);
+font-size: 20px;
+}
+
+.imgleft div h3{
+ font-size: 35px;
+ font-weight: bolder;
+ margin-top: 0rem;
+}
+
+.imgleft div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 12px;
+}
+
+.btnReadallLeft button{
+ height: 22px;
+ width: 100px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 13px;
+}
+
+.btnReadallLeft div{
+ width: 22px;
+ height: 22px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ margin-top: 2px !important;
+}
+
+.btnReadallLeft div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+}
+
+@media screen and (max-width:768.5px){
+.blogtitle span{
+font-size: 25px;
+}
+
+.blogtitle h1{
+font-size: 65px; 
+font-weight: bolder;
+}
+
+.blogtitle p{
+margin-top: 14px;
+color: rgb(255, 255 ,255, 0.7);
+font-size: 17px;
+}
+
+.imgleft div h3{
+ font-size: 25px;
+ font-weight: bolder;
+ margin-top: 0rem;
+}
+
+.imgleft div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 10px;
+}
+
+.btnReadallLeft button{
+ height: 20px;
+ width: 100px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 13px;
+ padding-top: 0px !important;
+}
+
+.btnReadallLeft div{
+ width: 20px;
+ height: 20px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+}
+
+.btnReadallLeft div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+}
+
+@media screen and (max-width:576.5px){
+.imgleft{
+  display: block;
+}
+
+.blogtitle span{
+font-size: 20px;
+}
+
+.blogtitle h1{
+font-size: 35px; 
+font-weight: bolder;
+}
+
+.blogtitle p{
+margin-top: 2px;
+color: rgb(255, 255 ,255, 0.7);
+font-size: 17px;
+}
+
+.imgleft div h3{
+ font-size: 20px;
+ font-weight: bolder;
+ margin-top: 0rem;
+}
+
+.imgleft div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 10px;
+}
+
+.btnReadallLeft{
+  justify-content: start;
+}
+
+.btnReadallLeft button{
+ height: 20px;
+ width: 100px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 10px;
+ padding-top: 0px !important;
+}
+
+.btnReadallLeft div{
+ width: 20px;
+ height: 20px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ margin-top: 5px !important;
+}
+
+.btnReadallLeft div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imgleft div div img{
+width: 100%;
+}
+
+
+}
+
+
+/* imgright */
+
+
+.imgright{
+  display: flex;
+}
+
+.imgright div div img{
+width: 90%;
+}
+
+.imgright div h6{
+  font-size: 10px;
+ font-weight: bolder;
+}
+
+.imgright div h3{
+ font-size: 50px;
+ font-weight: bolder;
+ margin-top: 0.5rem;
+}
+
+.imgright div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 15px;
+}
+
+.btnReadallRight{
+  display: flex;
+  gap: 0.3rem;
+  margin-top: 1rem;
+}
+
+.btnReadallRight button{
+ height: 30px;
+ width: 110px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 13px;
+}
+
+.btnReadallRight div{
+ width: 30px;
+ height: 30px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+}
+
+.btnReadallRight div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btnReadallRight div img{ 
+ width: 50% !important
+}
+
+@media screen and (max-width:992.5px){
+.blogtitle span{
+font-size: 35px;
+}
+
+.blogtitle h1{
+font-size: 80px; 
+font-weight: bolder;
+}
+
+.blogtitle p{
+margin-top: 17px;
+color: rgb(255, 255 ,255, 0.7);
+font-size: 20px;
+}
+
+.imgright div h3{
+ font-size: 35px;
+ font-weight: bolder;
+ margin-top: 0rem;
+}
+
+.imgright div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 12px;
+}
+
+.btnReadallRight button{
+ height: 22px;
+ width: 100px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 13px;
+}
+
+.btnReadallRight div{
+ width: 22px;
+ height: 22px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ margin-top: 2.5px !important;
+}
+
+.btnReadallRight div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+}
+
+@media screen and (max-width:768.5px){
+.blogtitle span{
+font-size: 25px;
+}
+
+.blogtitle h1{
+font-size: 65px; 
+font-weight: bolder;
+}
+
+.blogtitle p{
+margin-top: 14px;
+color: rgb(255, 255 ,255, 0.7);
+font-size: 17px;
+}
+
+.imgright div h3{
+ font-size: 25px;
+ font-weight: bolder;
+ margin-top: 0rem;
+}
+
+.imgright div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 10px;
+}
+
+.btnReadallRight button{
+ height: 20px;
+ width: 100px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 13px;
+ padding-top: 0px !important;
+}
+
+.btnReadallRight div{
+ width: 20px;
+ height: 20px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+}
+
+.btnReadallRight div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+}
+
+@media screen and (max-width:576.5px){
+
+.imgright{
+  flex-direction: column-reverse;
+}  
+
+.blogtitle span{
+font-size: 20px;
+}
+
+.blogtitle h1{
+font-size: 40px; 
+font-weight: bolder;
+}
+
+.blogtitle p{
+margin-top: 2px;
+color: rgb(255, 255 ,255, 0.7);
+font-size: 17px;
+}
+
+.imgright div h3{
+ font-size: 20px;
+ font-weight: bolder;
+ margin-top: 0rem;
+}
+
+.imgright div p{
+ color: rgb(255, 255 ,255, 0.7);
+ font-size: 10px;
+}
+
+.btnReadallLeft{
+  justify-content: start;
+}
+
+.btnReadallRight button{
+ height: 20px;
+ width: 100px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ font-weight: bolder;
+ font-size: 10px;
+ padding-top: 0px !important;
+}
+
+.btnReadallRight div{
+ width: 20px;
+ height: 20px;
+ background-color: rgb(255, 255 ,255);
+ border: none;
+ margin-top: 5.5px !important;
+}
+
+.btnReadallRight div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imgright div div img{
+width: 100%;
+}
+
+
+
+}

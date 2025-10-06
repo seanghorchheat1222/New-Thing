@@ -1,0 +1,644 @@
+.bannertext h1,
+.bannertext h5,
+.bannertext h6{
+  font-weight: bolder;
+}
+
+.bannertext{
+  margin-top: 2rem;
+}
+
+.bannertext h5{
+  font-size: 25px
+}
+
+.bannertext h1{
+  font-size: 100px !important;
+}
+
+.bannertext h6{
+  font-size: 15px
+}
+
+.bannerimg{
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.bannerimg img{
+  max-width: 100%;
+}
+
+@media screen and (max-width:992.5px){
+  .bannertext h5{
+  font-size: 15px
+}
+
+.bannertext h1{
+  font-size: 80px
+}
+
+.bannertext h6{
+  font-size: 10px
+}
+
+.bannertext{
+  margin-top: 1rem;
+}
+
+}
+
+@media screen and (max-width:768.5px){
+  .bannertext h5{
+  font-size: 13px
+}
+
+.bannertext h1{
+  font-size: 60px
+}
+
+.bannertext h6{
+  font-size: 10px
+}
+
+.bannertext{
+  margin-top: 1rem;
+}
+}
+
+@media screen and (max-width:576.5px){
+  .bannertext h5{
+  font-size: 13px
+}
+
+.bannertext h1{
+  font-size: 40px !important
+}
+
+.bannertext h6{
+  font-size: 10px
+}
+
+.bannertext{
+  margin-top: 0rem;
+}
+
+.bannerimg{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.bannerimg img{
+  width: 270px;
+}
+}
+
+.subbanner{
+ display: flex;
+ gap: 10rem
+}
+
+.subbannertext{
+ display: flex;
+ align-items: center;
+}
+
+.subbannertext h5{
+  font-size: 25px;
+  width: 120px;
+  font-weight: bolder;
+}
+
+.subbannerimg{
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+
+.subbannerimg img{
+  width: 1200px;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+@media screen and (max-width:992.5px){
+.subbannertext h5{
+  font-size: 15px;
+  width: 100px;
+  font-weight: bolder;
+}
+
+.subbanner{
+ display: flex;
+ gap: 8rem
+}
+
+}
+
+@media screen and (max-width:768.5px){
+.subbannertext h5{
+  font-size: 13px;
+  width: 100px;
+  font-weight: bolder;
+}
+
+.subbanner{
+ display: flex;
+ gap: 6rem
+}
+
+}
+
+@media screen and (max-width:576.5px){
+.subbanner{
+ display: block;
+}
+
+.subbannertext h5{
+  font-size: 13px;
+  width: 70px;
+  font-weight: bolder;
+}
+}
+
+.titlecontext{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.titlecontext h5{
+ font-weight: bolder;
+ font-size: 25px !important;
+ margin-top: 5px;
+}
+
+.titlecontext div{
+  width: 20px;
+  height: 20px;
+  background-color: rgb(255, 255, 2525);
+  border-radius: 100%;
+}
+
+.context h6{
+  font-weight: bolder;
+  font-size: 15px;
+  width: 500px
+}
+
+
+@media screen and (max-width:992.5px){
+.titlecontext{
+  gap: 10px;
+}
+
+.titlecontext div{
+  width: 10px;
+  height: 10px;
+}
+
+.titlecontext h5{
+ font-weight: bolder;
+ font-size: 15px !important;
+ margin-top: 8px;
+}
+
+.context h6{
+  font-weight: bolder;
+  font-size: 10px;
+  width: 350px
+}
+}
+
+@media screen and (max-width:576.5px){
+.titlecontext h5{
+ font-weight: bolder;
+ font-size: 13px !important;
+ margin-top: 8px;
+}
+
+.context h6{
+  font-weight: bolder;
+  font-size: 10px;
+  width: 100%
+}
+}
+
+.maintitlecontent{
+  width: 100%;
+  display: flex;
+  justify-content: end;
+
+}
+
+.submaintitlecontent h1{
+width: 500px;
+font-weight: bolder;
+font-size: 90px;
+
+/* hallow outline */
+-webkit-text-stroke: 1px rgb(255, 255, 255);
+-webkit-text-fill-color: transparent;
+color: transparent;
+
+background: linear-gradient(to bottom, white 0%, white 100%);
+background-size: 100% 0%; 
+background-repeat: no-repeat;
+-webkit-background-clip: text;
+background-clip: text;
+
+transition: background-size 6s ease;
+}
+
+.fillAnimate{
+  /* animation filling */
+ animation: fillText 2s ease forwards; 
+}
+
+@keyframes fillText{
+  from {
+    background-size: 100% 0;
+  }
+  to{
+    background-size: 100% 100%;
+  }
+}
+
+.Popuph6{
+  position: relative;
+  animation: Popup 2s ease forwards;
+}
+
+
+@keyframes Popup{
+  from{
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  top{
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+
+@media screen and (max-width:992.5px){
+.submaintitlecontent h1{
+width: 400px;
+font-weight: bolder;
+font-size: 70px;
+}
+}
+
+@media screen and (max-width:768.5px){
+.submaintitlecontent h1{
+width: 300px;
+font-weight: bolder;
+font-size: 50px;
+}
+}
+
+@media screen and (max-width:576.5px){
+.maintitlecontent{
+display: none ;
+}
+}
+
+.carouselcontext{
+  text-align: center;
+}
+
+.carouselcontext span{
+  display: inline-block;
+  width: 1px;
+  height: 30px;
+  background-color: rgb(255, 255, 255);
+}
+
+.carouselcontext h5{
+ font-weight: bolder;
+ font-size: 25px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 20px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 18px;
+}
+
+
+@media screen and (max-width:992.5px){
+.carouselcontext h5{
+ font-weight: bolder;
+ font-size: 15px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 10px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 8px;
+}
+}
+
+@media screen and (max-width:768.5px){
+.carouselcontext h5{
+ font-weight: bolder;
+ font-size: 15px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 10px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 8px;
+}
+}
+
+@media screen and (max-width:576.5px){
+.carouselcontext h5{
+ font-weight: bolder;
+ font-size: 13px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 13px;
+}
+
+.carouselcontext h6{
+ font-weight: bolder;
+ font-size: 10px;
+}
+}
+
+.carousel{
+  overflow: hidden;
+  width: 100%;
+}
+
+.group{
+  display: flex;
+  gap: 10px;
+  animation: scrolling 15s linear infinite;
+}
+
+.card img{
+ max-width: 500px !important;
+}
+
+@keyframes scrolling{
+  0% { transform: translateX(0);}
+  100% { transform: translateX(-100%);}
+}
+
+@media screen and (max-width:992.5px){
+.card img{
+ max-width: 400px !important;
+}
+}
+
+@media screen and (max-width:768.5px){
+.card img{
+ max-width: 300px !important;
+}
+}
+
+@media screen and (max-width:576.5px){
+.card img{
+ max-width: 200px !important;
+}
+}
+
+.subtitlecontext h5,.subtitlecontext span{
+  margin: 0;
+  padding: 0;
+}
+
+
+.subtitlecontext h5{
+  font-weight: bolder;
+  font-size: 25px;
+}
+
+.subtitlecontext span{
+ display: inline-block;
+ width: 100%;
+ height: 1px;
+ background-color: rgb(255, 255, 255);
+}
+
+.subtitlecontext .elementp{
+ width: 100%;
+ display: flex;
+ justify-content: end;
+ color: rgb(255, 255, 255, 0.7)
+}
+
+.elementp p{
+ width: 610px !important;
+ font-size: 18px;
+}
+
+
+@media screen and (max-width:992.5px){
+.subtitlecontext h5{
+  font-size: 15px;
+}
+
+.elementp p{
+ font-size: 15px;
+}
+}
+
+@media screen and (max-width:768.5px){
+.subtitlecontext h5{
+  font-size: 13px;
+}
+
+.elementp p{
+ font-size: 14px;
+}
+}
+
+@media screen and (max-width:576.5px){
+.subtitlecontext h5{
+  font-size: 13px;
+}
+
+.elementp p{
+ font-size: 14px;
+}
+}
+
+.videocapture{
+ width: 100%;
+ overflow: hidden;
+ position: relative;
+}
+
+.videocapture video{
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+.subvideocapture {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 80%;
+  background-color: rgb(0, 0, 0, 0.7);
+  border-radius: 15px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 20px;
+}
+
+.subvideocapture h5{
+ font-size: 25px;
+ font-weight: bolder;
+}
+
+.subvideocapture h6{
+ font-size: 15px;
+ font-weight: bolder;
+}
+
+.minisubvideocapture{
+  width: 500px;
+  position: absolute;
+  bottom: 3%
+}
+
+.minisubvideocapture video{
+  width: 500px;
+  height: 200px;
+}
+
+.minisubvideocapture div{
+ font-weight: bolder;
+ font-size: 15px;
+ display: flex;
+ justify-content: space-between;
+}
+
+@media screen and (max-width:992.5px){
+ .videocapture video{
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+} 
+
+.minisubvideocapture{
+  width: 400px;
+}
+
+.minisubvideocapture video{
+  width: 400px;
+  height: 200px;
+}
+
+.subvideocapture h5{
+ font-size: 15px;
+}
+
+.subvideocapture h6{
+ font-size: 10px;
+}
+
+.minisubvideocapture div{
+ font-size: 10px;
+}
+}
+
+@media screen and (max-width:768.5px){
+  .videocapture video{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.minisubvideocapture{
+  width: 300px;
+}
+
+.minisubvideocapture video{
+  width: 300px;
+  height: 150px;
+}
+
+ .subvideocapture h5{
+ font-size: 13px;
+}
+
+.subvideocapture h6{
+ font-size: 10px;
+}
+
+.minisubvideocapture div{
+ font-size: 10px;
+}
+}
+
+@media screen and (max-width:576.5px){
+  .videocapture video{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.minisubvideocapture{
+  width: 200px;
+}
+
+.minisubvideocapture video{
+  width: 200px;
+  height: 100px;
+}
+
+.subvideocapture h5{
+ font-size: 13px;
+}
+
+.subvideocapture h6{
+ font-size: 10px;
+}
+
+.minisubvideocapture div{
+ font-size: 10px;
+}
+}
+
+.logointro img{
+ width: 100px;
+ animation: fadeOut 3s ease forwards;
+}
+
+@keyframes fadeOut {
+from{ opacity: 0;}
+to{opacity: 1;}
+}
+
+
+
+
+
+
+

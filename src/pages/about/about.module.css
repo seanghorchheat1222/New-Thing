@@ -1,0 +1,301 @@
+:root{
+  color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+}
+
+.mainabout{
+  padding-left: 1rem;
+  width: 100%;
+  display: flex;
+  gap: 5rem;
+}
+
+.aboutcontext{
+  width: 1200px
+}
+
+.aboutcontext h1{
+  text-align: center;
+  margin-bottom: 5%;
+  font-weight: bolder;
+  font-size: 50px;
+}
+
+.aboutcontext div h6{
+  font-size: 15px;
+  font-weight: bolder;
+  width: 95%;
+}
+
+.titledisplay{
+ display: none;
+}
+
+.titledisplay h1{
+  text-align: center;
+  font-weight: bolder;
+  margin-bottom: 1rem;
+}
+
+.displaysubaboutcontext{
+display: none;
+}
+
+
+.aboutcontext .subaboutcontext:last-child{
+  margin-top: 60%;
+}
+
+
+
+
+@media screen and (max-width:992.5px){
+ .aboutcontext h1{
+  font-size: 40px;
+}
+  
+.aboutcontext{
+  width: 900px
+}
+
+.aboutcontext div h6{
+  font-size: 10px;
+}
+
+.mainabout{
+  padding-left: 0.5rem;
+  gap: 2rem
+}
+
+.aboutcontextvideo video{
+height: 150px !important;
+}
+
+.aboutcontextvideo{
+  margin-top: -15% !important;
+}
+
+.aboutimgcontext div p span{ 
+width: 25% !important;
+}
+
+.aboutimgcontext div:nth-child(1){
+ margin-top: -90%;
+ font-size: 18px !important;
+ color: rgb(255, 255, 255, 0.7)
+}
+
+.aboutimg div:nth-child(2){
+text-align: end;
+ margin-top: 45%;
+ font-size: 12px !important;
+ color: rgb(255, 255, 255, 0.7)
+}
+}
+
+@media screen and (max-width:768.5px){
+ .aboutcontext h1{
+  font-size: 30px;
+}
+.mainabout{
+  gap: 1rem
+}
+
+.subaboutcontext div{
+  width: 8px;
+  height: 8px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 100px;
+}
+
+.aboutcontext{
+  width: 700px
+}
+
+.aboutcontext div h6{
+  font-size: 10px;
+}
+
+.mainabout{
+  padding-left: 0.5rem;
+}
+
+.aboutcontextvideo video{
+height: 120px !important;
+}
+
+.aboutcontextvideo{
+  margin-top: -15% !important;
+}
+
+.aboutimgcontext div p span{ 
+width: 20% !important;
+}
+
+.aboutimgcontext div:nth-child(1){
+ margin-top: -80% !important;
+ font-size: 14px !important;
+ color: rgb(255, 255, 255, 0.7)
+}
+
+.aboutimg div:nth-child(2){
+  text-align: end;
+ margin-top: 40% !important;
+ font-size: 10px !important;
+ color: rgb(255, 255, 255, 0.7)
+}
+}
+
+@media screen and (max-width:576.5px){
+
+.titledisplay{
+ display: block;
+}
+
+.titledisplay h1{
+ font-size: 30px;
+}
+
+.mainabout{
+  padding-right: 0.5rem;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0rem
+
+}
+
+.aboutcontext{
+  width: 100%
+}
+
+.aboutcontext h1{
+  display: none;
+}
+
+.displaysubaboutcontext{
+display: block !important;
+}
+
+.subaboutcontext {
+  margin-bottom: 1.5rem;
+}
+
+.aboutcontextvideo video{
+position: static;
+margin-top: 12% !important;
+}
+
+.aboutcontextvideo{
+  margin-bottom: 1.5rem !important;
+}
+
+.subaboutimg{
+  position: static !important;
+  z-index: 1;
+}
+
+.aboutimgcontext div:nth-child(1){
+  display: none;
+}
+
+.aboutimg div:nth-child(2){
+text-align: center !important;
+margin-top: -10% !important;
+font-size: 10px !important;
+color: rgb(255, 255, 255, 0.7)
+}
+
+.displaysubaboutcontext{
+  display: none;
+}
+
+.aboutcontext .subaboutcontext:last-child{
+  margin-top: 1.5rem;
+}
+}
+
+@media screen and (max-width: 400px) {
+.aboutimg div:nth-child(2){
+text-align: center !important;
+margin-top: -18% !important;
+font-size: 10px !important;
+color: rgb(255, 255, 255, 0.7)
+}
+
+}
+
+.subaboutcontext{
+  display: flex;
+  gap: 1rem
+}
+
+.subaboutcontext div{
+  width: 15px;
+  height: 15px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 100px;
+}
+
+.aboutcontextvideo{
+  margin-bottom: 60%;
+}
+
+.aboutcontextvideo video{
+position: relative;
+width: 100%;
+height: 200px;
+margin-top: 60%;
+object-fit: cover;
+}
+
+.aboutcontextvideo div{
+  display: flex;
+}
+
+.aboutcontextvideo div h6:last-child{
+  display: flex;
+  justify-content: end;
+}
+
+
+
+
+/* right side ///////////////////////////////////////////////// */
+
+.subaboutimg{
+  display: flex;
+  justify-content: end;
+  position: sticky;
+  top: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.subaboutimg img{
+ width: 100%;
+}
+
+.aboutimgcontext div p{ 
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.aboutimgcontext div p span{ 
+display: inline-block;
+width: 55%;
+}
+
+.aboutimgcontext div:nth-child(1){
+ margin-top: -90%;
+ font-size: 24px;
+ color: rgb(255, 255, 255, 0.7)
+}
+
+
+.aboutimg div:nth-child(2){
+text-align: end;
+ margin-top: 45%;
+ font-size: 15px;
+ color: rgb(255, 255, 255, 0.7)
+}
